@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".docs/images/LazFulliLogo.png" alt="Lazi Engine Logo" width="600">
+  <img src="docs/images/LazFulliLogo.png" alt="Lazi Engine Logo" width="600">
 </p>
 
 # Lazi Engine
