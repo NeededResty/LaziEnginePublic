@@ -34,4 +34,5 @@ An open-source Friday Night Funkin' engine built in **Godot 4.7**, made to help 
 
 #### Dimensions
 - [x] 2D
-- [ ] 2.5D and 3D
+- [ ] 2.5D (Basically just 3D stages)
+- [ ] 3D
